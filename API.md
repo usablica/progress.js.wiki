@@ -96,6 +96,23 @@ Increase the progress-bar bar specified size. Default size is 1.
 progressJs().increase(); //increase one percent
 progressJs().increase(2); //increase two percent
 ```
+
+-----
+
+###progressJs.end()
+
+End the progress-bar and remove the elements from page.
+
+**Available since**: v0.1.0
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().start().set(20).end()
+```
+
 -----
 
 ###progressJs.setOption(option, value)
@@ -140,3 +157,64 @@ progressJs().setOptions({ 'theme': 'black', 'overlayMode': true });
 ```
 
 ----
+
+###progressJs.onbeforeend(providedCallback)
+
+Set a callback function for before end of the progress-bar.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - providedCallback : Function
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().onbeforeend(function() {
+  alert("before end");
+});
+```
+
+----
+
+###progressJs.onbeforestart(providedCallback)
+
+Set a callback function to call before start the progress-bar.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - providedCallback : Function
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().onbeforestart(function() {
+  alert("before start");
+});
+```
+
+----
+
+###progressJs.onprogress(providedCallback)
+
+Set callback function to call for each change of progress-bar.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - providedCallback : Function
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().onprogress(function(targetElm, percent) {
+  alert("progress changed to:" + percent);
+});
+```
