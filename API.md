@@ -33,3 +33,46 @@ Start the progress-bar for defined element(s).
 progressJs().start()
 ```
 -----
+
+###progressJs.setOption(option, value)
+
+Set a single option to progressJs object.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - option : String
+   Option key name.
+
+ - value : String/Number
+   Value of the option.
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().setOption("theme", "black");
+```
+
+----
+
+###progressJs.setOptions(options)
+
+Set a group of options to the progressJs object.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - options : Object
+   Object that contains option keys with values.
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().setOptions({ 'theme': 'black', 'overlayMode': true });
+```
+
+----
