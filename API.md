@@ -34,6 +34,37 @@ progressJs().start()
 ```
 -----
 
+###progressJs.set(percent)
+
+Set specific percentage to progress-bar
+
+**Available since**: v0.1.0
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().set(20); //set progress to 20%
+```
+-----
+
+###progressJs.increase([size])
+
+Increase the progress-bar bar specified size. Default size is 1.
+
+**Available since**: v0.1.0
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().increase(); //increase one percent
+progressJs().increase(2); //increase two percent
+```
+-----
+
 ###progressJs.setOption(option, value)
 
 Set a single option to progressJs object.
