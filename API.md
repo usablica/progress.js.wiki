@@ -40,6 +40,10 @@ Set specific percentage to progress-bar
 
 **Available since**: v0.1.0
 
+**Parameters:**
+ - percent: Number
+   Set to specific percentage
+
 **Returns:**
  - progressJs object.
 
@@ -47,6 +51,29 @@ Set specific percentage to progress-bar
 ```javascript
 progressJs().set(20); //set progress to 20%
 ```
+-----
+
+###progressJs.autoIncrease(size, millisecond)
+
+Set an auto-increase timer for the progress-bar.
+
+**Available since**: v0.1.0
+
+**Parameters:**
+ - size: Number
+   The size of increment when timer elapsed
+
+ - millisecond: Number
+   Timer in milliseconds
+
+**Returns:**
+ - progressJs object.
+
+**Example:**
+```javascript
+progressJs().start().autoIncrease(4, 500); //every 500 milliseconds, percentage + 4
+```
+
 -----
 
 ###progressJs.increase([size])
