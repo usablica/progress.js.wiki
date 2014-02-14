@@ -32,6 +32,7 @@ Start the progress-bar for defined element(s).
 ```javascript
 progressJs().start()
 ```
+
 -----
 
 ###progressJs.set(percent)
@@ -41,7 +42,7 @@ Set specific percentage to progress-bar
 **Available since**: v0.1.0
 
 **Parameters:**
- - percent: Number
+ - percent: Number  
    Set to specific percentage
 
 **Returns:**
@@ -51,6 +52,7 @@ Set specific percentage to progress-bar
 ```javascript
 progressJs().set(20); //set progress to 20%
 ```
+
 -----
 
 ###progressJs.autoIncrease(size, millisecond)
@@ -60,10 +62,10 @@ Set an auto-increase timer for the progress-bar.
 **Available since**: v0.1.0
 
 **Parameters:**
- - size: Number
+ - size: Number  
    The size of increment when timer elapsed
 
- - millisecond: Number
+ - millisecond: Number  
    Timer in milliseconds
 
 **Returns:**
@@ -82,6 +84,10 @@ Increase the progress-bar bar specified size. Default size is 1.
 
 **Available since**: v0.1.0
 
+**Parameters:**
+ - size: Number  
+   The size of increment
+
 **Returns:**
  - progressJs object.
 
@@ -99,10 +105,10 @@ Set a single option to progressJs object.
 **Available since**: v0.1.0
 
 **Parameters:**
- - option : String
+ - option : String  
    Option key name.
 
- - value : String/Number
+ - value : String/Number  
    Value of the option.
 
 **Returns:**
@@ -122,7 +128,7 @@ Set a group of options to the progressJs object.
 **Available since**: v0.1.0
 
 **Parameters:**
- - options : Object
+ - options : Object  
    Object that contains option keys with values.
 
 **Returns:**
