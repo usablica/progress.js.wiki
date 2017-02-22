@@ -1,6 +1,6 @@
 ###progressJs([targetElm])
 
-Creating an ProgressJS object.
+Creating a ProgressJS object.
 
 **Available since**: v0.1.0
 
