@@ -1,4 +1,4 @@
-###progressJs([targetElm])
+### progressJs([targetElm])
 
 Creating a ProgressJS object.
 
@@ -19,7 +19,7 @@ progressJs("#targetElement") //start progress-bar for element id='targetElement'
 
 -----
 
-###progressJs.start()
+### progressJs.start()
 
 Start the progress-bar for defined element(s).
 
@@ -35,7 +35,7 @@ progressJs().start()
 
 -----
 
-###progressJs.set(percent)
+### progressJs.set(percent)
 
 Set specific percentage to progress-bar
 
@@ -55,7 +55,7 @@ progressJs().set(20); //set progress to 20%
 
 -----
 
-###progressJs.autoIncrease(size, millisecond)
+### progressJs.autoIncrease(size, millisecond)
 
 Set an auto-increase timer for the progress-bar.
 
@@ -78,7 +78,7 @@ progressJs().start().autoIncrease(4, 500); //every 500 milliseconds, percentage 
 
 -----
 
-###progressJs.increase([size])
+### progressJs.increase([size])
 
 Increase the progress-bar bar specified size. Default size is 1.
 
@@ -99,7 +99,7 @@ progressJs().increase(2); //increase two percent
 
 -----
 
-###progressJs.end()
+### progressJs.end()
 
 End the progress-bar and remove the elements from page.
 
@@ -115,7 +115,7 @@ progressJs().start().set(20).end()
 
 -----
 
-###progressJs.setOption(option, value)
+### progressJs.setOption(option, value)
 
 Set a single option to progressJs object.
 
@@ -138,7 +138,7 @@ progressJs().setOption("theme", "black");
 
 ----
 
-###progressJs.setOptions(options)
+### progressJs.setOptions(options)
 
 Set a group of options to the progressJs object.
 
@@ -158,7 +158,7 @@ progressJs().setOptions({ 'theme': 'black', 'overlayMode': true });
 
 ----
 
-###progressJs.onbeforeend(providedCallback)
+### progressJs.onbeforeend(providedCallback)
 
 Set a callback function for before end of the progress-bar.
 
@@ -179,7 +179,7 @@ progressJs().onbeforeend(function() {
 
 ----
 
-###progressJs.onbeforestart(providedCallback)
+### progressJs.onbeforestart(providedCallback)
 
 Set a callback function to call before start the progress-bar.
 
@@ -200,7 +200,7 @@ progressJs().onbeforestart(function() {
 
 ----
 
-###progressJs.onprogress(providedCallback)
+### progressJs.onprogress(providedCallback)
 
 Set callback function to call for each change of progress-bar.
 
